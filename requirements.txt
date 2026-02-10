@@ -1,0 +1,45 @@
+# =============================================================================
+# PYTHON BAĞIMLILIKLARI (Dependencies)
+# =============================================================================
+# Bu dosya, ETL pipeline'ı için gerekli Python paketlerini listeler.
+# Airflow container'ı başlatıldığında bu paketler otomatik yüklenir.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# VERİ İŞLEME
+# -----------------------------------------------------------------------------
+# pandas: DataFrame işlemleri, veri manipülasyonu ve analizi için
+pandas>=2.0.0
+
+# numpy: Sayısal hesaplamalar ve array işlemleri için
+numpy>=1.24.0
+
+# -----------------------------------------------------------------------------
+# HTTP İSTEKLERİ
+# -----------------------------------------------------------------------------
+# requests: CoinGecko API'ye HTTP istekleri göndermek için
+requests>=2.31.0
+
+# -----------------------------------------------------------------------------
+# VERİTABANI BAĞLANTISI
+# -----------------------------------------------------------------------------
+# sqlalchemy: ORM ve veritabanı bağlantısı için
+# Airflow 2.8 ile uyumlu sürüm (2.x değil 1.4.x kullanıyoruz)
+SQLAlchemy>=1.4.0,<2.0.0
+
+# psycopg2-binary: PostgreSQL driver'ı (SQLAlchemy için gerekli)
+# "binary" versiyonu derleme gerektirmez, Docker'da daha kolay çalışır
+psycopg2-binary>=2.9.9
+
+# -----------------------------------------------------------------------------
+# TARİH/SAAT İŞLEMLERİ
+# -----------------------------------------------------------------------------
+# python-dateutil: Gelişmiş tarih/saat ayrıştırma için
+python-dateutil>=2.8.2
+
+# -----------------------------------------------------------------------------
+# LOGLAMA VE HATA AYIKLAMA
+# -----------------------------------------------------------------------------
+# Airflow zaten loglama için gerekli paketleri içerir
+# Ek olarak tenacity paketi retry mantığı için kullanılabilir
+tenacity>=8.2.0
